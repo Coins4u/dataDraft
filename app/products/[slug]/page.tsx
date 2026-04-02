@@ -69,6 +69,8 @@ export default async function ProductPage({ params }: ProductPageProps) {
         <div className="mt-10 flex flex-wrap gap-3">
           <InvoiceLeadCapture
             productName={product.name}
+            productPrice={product.price}
+            productDescription={product.description}
             brandName={BRAND_NAME}
             paypalLink={product.paypalLink}
           />

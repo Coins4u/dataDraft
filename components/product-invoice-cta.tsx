@@ -5,6 +5,8 @@ import InvoiceLeadModal from "@/components/invoice-lead-modal";
 
 export default function InvoiceLeadCapture(props: {
   productName: string;
+  productPrice: string;
+  productDescription: string;
   brandName: string;
   paypalLink: string;
 }) {
@@ -23,6 +25,8 @@ export default function InvoiceLeadCapture(props: {
         open={open}
         onClose={() => setOpen(false)}
         productName={props.productName}
+        productPrice={props.productPrice}
+        productDescription={props.productDescription}
         brandName={props.brandName}
         paypalLink={props.paypalLink}
       />

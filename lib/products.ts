@@ -22,7 +22,7 @@ export const productTiers: ProductTier[] = [
       "https://datadraft.mysellauth.com/checkout/901e29dffbb68-0000011081894",
     audience: "Early-stage operators and founders building financial discipline.",
     description:
-      "A practical budgeting system to track cash flow, monitor burn, and improve monthly planning confidence.",
+      "A professional Excel-based budgeting and cash flow system designed to track business expenses and monitor monthly financial health.",
     deliverables: [
       "Budget tracker template",
       "Expense categorization framework",
@@ -39,7 +39,7 @@ export const productTiers: ProductTier[] = [
       "https://datadraft.mysellauth.com/checkout/7678ac16efaa2-0000011081908",
     audience: "Freelancers and solo consultants managing tax and legal readiness.",
     description:
-      "A compliance-focused toolkit to keep records clean, deadlines visible, and reporting audit-ready.",
+      "A high-level security hardening toolkit featuring automated scripts to secure Windows environments and ensure data compliance.",
     deliverables: [
       "Invoice and revenue log",
       "Tax reserve planning model",
@@ -56,7 +56,7 @@ export const productTiers: ProductTier[] = [
       "https://datadraft.mysellauth.com/checkout/0f106d2836390-0000011081927",
     audience: "Founders validating offers, pricing, and growth assumptions.",
     description:
-      "A structured model for scenario planning, profitability testing, and strategic decision support.",
+      "A comprehensive financial modeling suite for small businesses, including profitability testing and strategic KPI planning templates.",
     deliverables: [
       "Unit economics calculator",
       "Scenario simulation workbook",
@@ -73,7 +73,7 @@ export const productTiers: ProductTier[] = [
       "https://datadraft.mysellauth.com/checkout/169882f5fee94-0000011081947",
     audience: "Teams managing project delivery and operational performance.",
     description:
-      "A dashboard that centralizes milestones, resource allocation, and performance signals for faster execution.",
+      "A robust SQL-based data architecture for managing complex business ledgers, inventory, and cross-departmental records.",
     deliverables: [
       "Project KPI dashboard",
       "Timeline and dependency tracker",
@@ -90,7 +90,7 @@ export const productTiers: ProductTier[] = [
       "https://datadraft.mysellauth.com/checkout/e9c58afbe7b1d-0000011081955",
     audience: "Founders preparing investor, lender, or board-level presentations.",
     description:
-      "A strategic pitch framework that combines narrative clarity with defensible financial logic.",
+      "Full source code for a responsive, React-based Business Intelligence dashboard for visualizing key performance metrics.",
     deliverables: [
       "Investor-ready slide structure",
       "Financial narrative template",
@@ -107,7 +107,7 @@ export const productTiers: ProductTier[] = [
       "https://datadraft.mysellauth.com/checkout/eb8edc545c436-0000011081963",
     audience: "SMEs and startups scaling operations and capital planning.",
     description:
-      "A robust forecasting suite for revenue planning, hiring capacity, and capital runway management.",
+      "A curated collection of market datasets and analytical models for forecasting revenue and identifying consumer growth trends.",
     deliverables: [
       "12 to 24 month financial forecast",
       "Cash runway stress-test module",
@@ -124,7 +124,7 @@ export const productTiers: ProductTier[] = [
       "https://datadraft.mysellauth.com/checkout/91f09f9f835ee-0000011081974",
     audience: "Operational leaders standardizing systems across teams.",
     description:
-      "A framework for aligning process design, KPI governance, and accountability rhythms.",
+      "A master library of Python-based analytical scripts for advanced data cleaning, visualization, and automated reporting.",
     deliverables: [
       "Operations KPI architecture",
       "Process governance templates",
@@ -141,7 +141,7 @@ export const productTiers: ProductTier[] = [
       "https://datadraft.mysellauth.com/checkout/3e348853d0030-0000011082013",
     audience: "Teams wanting a complete strategic and financial template library.",
     description:
-      "A lifetime bundle of the full DataDraft library with high-impact models, dashboards, and strategic playbooks.",
+      "A lifetime access bundle of our complete library, including cloud architecture blueprints, database models, and deployment scripts.",
     deliverables: [
       "Full tier library access",
       "Priority update releases",

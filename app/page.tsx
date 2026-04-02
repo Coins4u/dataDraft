@@ -87,8 +87,8 @@ export default function Home() {
                 <p className="mt-4 text-2xl font-semibold text-sky-300">
                   {tier.price}
                 </p>
-                <p className="mt-2 text-sm text-slate-400">
-                  Structured for immediate implementation and measurable outcomes.
+                <p className="mt-2 text-sm leading-relaxed text-slate-400">
+                  {tier.description}
                 </p>
                 <Link
                   href={`/products/${tier.slug}`}

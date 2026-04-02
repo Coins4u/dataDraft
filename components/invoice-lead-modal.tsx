@@ -6,6 +6,8 @@ type InvoiceLeadModalProps = {
   open: boolean;
   onClose: () => void;
   productName: string;
+  productPrice: string;
+  productDescription: string;
   brandName: string;
   paypalLink: string;
 };
@@ -57,6 +59,8 @@ export default function InvoiceLeadModal(props: InvoiceLeadModalProps) {
           email: trimmedEmail,
           country: trimmedCountry,
           productName: props.productName,
+          productPrice: props.productPrice,
+          productDescription: props.productDescription,
           brandName: props.brandName,
           paypalLink: props.paypalLink,
         }),
