@@ -17,7 +17,7 @@ export const productTiers: ProductTier[] = [
     id: 1,
     slug: "budget-insight-pro",
     name: "Starter Pack",
-    price: "$14.32",
+    price: "€14.32",
     paypalLink:
       "https://datadraft.mysellauth.com/checkout/901e29dffbb68-0000011081894",
     audience: "Early-stage operators and founders building financial discipline.",
@@ -34,7 +34,7 @@ export const productTiers: ProductTier[] = [
     id: 2,
     slug: "freelancer-compliance-kit",
     name: "Elite Vault",
-    price: "$25.86",
+    price: "€25.86",
     paypalLink:
       "https://datadraft.mysellauth.com/checkout/7678ac16efaa2-0000011081908",
     audience: "Freelancers and solo consultants managing tax and legal readiness.",
@@ -51,7 +51,7 @@ export const productTiers: ProductTier[] = [
     id: 3,
     slug: "strategic-business-modeler",
     name: "Business Suite",
-    price: "$37.31",
+    price: "€37.31",
     paypalLink:
       "https://datadraft.mysellauth.com/checkout/0f106d2836390-0000011081927",
     audience: "Founders validating offers, pricing, and growth assumptions.",
@@ -68,7 +68,7 @@ export const productTiers: ProductTier[] = [
     id: 4,
     slug: "project-intelligence-dashboard",
     name: "Enterprise Ledger",
-    price: "$49.12",
+    price: "€49.12",
     paypalLink:
       "https://datadraft.mysellauth.com/checkout/169882f5fee94-0000011081947",
     audience: "Teams managing project delivery and operational performance.",
@@ -85,7 +85,7 @@ export const productTiers: ProductTier[] = [
     id: 5,
     slug: "high-stakes-pitch-deck",
     name: "Pro Dashboard Access",
-    price: "$24.89",
+    price: "€24.89",
     paypalLink:
       "https://datadraft.mysellauth.com/checkout/e9c58afbe7b1d-0000011081955",
     audience: "Founders preparing investor, lender, or board-level presentations.",
@@ -102,7 +102,7 @@ export const productTiers: ProductTier[] = [
     id: 6,
     slug: "growth-finance-forecasting-models",
     name: "Growth Bundle",
-    price: "$36.49",
+    price: "€36.49",
     paypalLink:
       "https://datadraft.mysellauth.com/checkout/eb8edc545c436-0000011081963",
     audience: "SMEs and startups scaling operations and capital planning.",
@@ -119,7 +119,7 @@ export const productTiers: ProductTier[] = [
     id: 7,
     slug: "enterprise-operations-framework",
     name: "Premium Toolkit",
-    price: "$46.65",
+    price: "€46.65",
     paypalLink:
       "https://datadraft.mysellauth.com/checkout/91f09f9f835ee-0000011081974",
     audience: "Operational leaders standardizing systems across teams.",
@@ -136,7 +136,7 @@ export const productTiers: ProductTier[] = [
     id: 8,
     slug: "the-intelligence-vault",
     name: "Ultimate Data Infrastructure",
-    price: "$69.09",
+    price: "€69.09",
     paypalLink:
       "https://datadraft.mysellauth.com/checkout/3e348853d0030-0000011082013",
     audience: "Teams wanting a complete strategic and financial template library.",
